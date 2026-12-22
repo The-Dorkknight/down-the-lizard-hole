@@ -1,0 +1,22 @@
+Lizard Scanner diagnostics, 2026-10-19 14:11
+
+app: Lizard Scanner 0.5.0-wip (Built 2026-10-18 21:30)
+lizard_camera: 0.5.0-wip
+diag: 0.5.0-wip
+python: 3.12.3
+platform: Linux-6.14.0-37-generic-x86_64-with-glibc2.39
+machine: x86_64
+cpus: 8
+numpy: 1.26.4
+pillow: 10.2.0
+v4l2_ctl: v4l2-ctl 1.26.1
+cpu: Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz
+
+[OK     ] USB connection: Both cameras found at USB 2 speed on uvcvideo.
+[OK     ] Camera A video: 10.1 pictures a second, 0 late, stripe pattern in every picture (the projector flashes once per exposure, no dark pictures), pictures 276-277 KB.
+[OK     ] Video modes and settings: Camera A: 17 settings, camera B: 17. exposure 1..120 (default 60), gain 16..255 (default 16).
+[OK     ] Serial number: Serial: CRSL*******
+[OK     ] Projector and room light: Stripe pattern in 100% of the view, stripe detail 57.9, room infrared 20 of 255 (between the stripes), 0.0% blown out.
+[OK     ] Depth speed: 492 ms per depth picture while tracking (2.0 a second), 3093 ms for a full search, on this computer.
+[PROBLEM] Flat wall check: Depth in only 0% of the view.
+           What to do: Check the distance (18-35 cm), the light (AUTO-TUNE) and that a plain wall fills the view.

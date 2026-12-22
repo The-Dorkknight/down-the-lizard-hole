@@ -1,0 +1,16 @@
+CR-Scan Lizard wall calibration (rough), 2026-10-19 14:06
+Scanner CRSL*******, mode mjpg, lizard_camera 0.5.0-wip
+
+4 walls, reference at 230 mm. The stripes slide along x.
+Fit: K 54138 to 75229 px·mm across the picture, optical centre 14 mm from the glass, 1.57 px RMS; worst wall 2.3 mm off.
+Focal length 1006 px (guessed).
+
+distance_mm  matched  shift_px  error_mm  spread_mm  tilt_mm
+      180.0      50%      78.3     -0.18       0.39     0.92
+      230.0   (reference wall)
+      280.0      70%     -49.1     -2.28       0.35     0.40
+      330.0      58%     -88.7      1.59       0.81     1.89
+
+error_mm: median depth the fit gives back for that wall, minus the tape measure.
+spread_mm: how much that wall's depth varies over the picture (robust).
+tilt_mm: right third minus left third (a wall at an angle shows here).

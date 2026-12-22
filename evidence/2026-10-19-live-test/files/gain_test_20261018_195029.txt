@@ -1,0 +1,15 @@
+Lizard gain test 2026-10-18 19:50 (lizard_camera 0.4.0-wip)
+Scanner: CRSL*******
+Light watched: White ring (camera B)
+Seen by eye: did its brightness change? Couldn't tell
+Conclusion: No answer this time; try in a darker room.
+Picture: lit pictures went from 127 to 255 (+101%) as it went 16 to 128
+
+       gain  lit_frame_level  dark_frame_level
+         16            126.8             126.4
+         40            220.9             213.4
+         65            251.7             251.7
+         96            254.6             254.6
+        128            254.9             254.9
+
+The picture always gets brighter with exposure and gain; only your eye can tell what the ring itself did.

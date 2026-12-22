@@ -1,0 +1,16 @@
+Lizard exposure test 2026-10-18 19:49 (lizard_camera 0.4.0-wip)
+Scanner: CRSL*******
+Light watched: White ring (camera B)
+Seen by eye: did its brightness change? Yes, clearly
+Conclusion: The light follows exposure: exposure is the flash length, as suspected.
+Picture: lit pictures went from 33 to 242 (+632%) as it went 1 to 10
+
+exposure_ms  lit_frame_level  dark_frame_level
+        0.1             33.0              32.8
+        0.2             31.6               1.4
+        0.3             76.9              65.6
+        0.5            136.9             128.7
+        0.7            195.1             176.4
+          1            241.6             237.2
+
+The picture always gets brighter with exposure and gain; only your eye can tell what the ring itself did.

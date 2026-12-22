@@ -1,0 +1,16 @@
+Lizard exposure test 2026-10-18 19:51 (lizard_camera 0.4.0-wip)
+Scanner: CRSL*******
+Light watched: Red infrared glow (camera A)
+Seen by eye: did its brightness change? Yes, clearly
+Conclusion: The light follows exposure: exposure is the flash length, as suspected.
+Picture: lit pictures went from 0 to 27 (+2652%) as it went 1 to 10
+
+exposure_ms  lit_frame_level  dark_frame_level
+        0.1              0.0               0.0
+        0.2              1.8               1.7
+        0.3              6.1               5.8
+        0.5             14.1              13.5
+        0.7             19.0              18.4
+          1             26.5              26.0
+
+The picture always gets brighter with exposure and gain; only your eye can tell what the ring itself did.
